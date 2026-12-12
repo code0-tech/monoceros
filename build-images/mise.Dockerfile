@@ -1,5 +1,5 @@
 FROM debian:13.7-slim
-LABEL org.opencontainers.image.source=https://github.com/code0-tech/internal-tooling
+LABEL org.opencontainers.image.source=https://github.com/code0-tech/monoceros
 
 RUN apt-get update && apt-get install curl git -y && rm -rf /var/lib/apt/lists/*
 
