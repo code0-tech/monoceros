@@ -1,4 +1,4 @@
-FROM ghcr.io/code0-tech/build-images/mise:680.1
+FROM ghcr.io/code0-tech/build-images/mise:711.1
 
 # renovate: datasource=github-releases depName=FiloSottile/age extractVersion=^v(?<version>.+)$
 ARG AGE_VERSION=1.4.0
