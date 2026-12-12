@@ -22,6 +22,8 @@ jobs:
           #  tag_suffix: ''
           - image: mise
             tag_suffix: ''
+          - image: backup-runner
+            tag_suffix: ''
           - image: node-playwright
             tag_suffix: '-node-24.13'
             args: '--build-arg NODE_VERSION=24.13.0'
