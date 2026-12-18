@@ -10,3 +10,5 @@ ARG RCLONE_VERSION=1.76.1
 ARG OTEL_CLI_VERSION=0.4.5
 
 RUN mise use -g age@$AGE_VERSION rclone@$RCLONE_VERSION github:equinix-labs/otel-cli@$OTEL_CLI_VERSION
+
+RUN apt-get update && apt-get install -y --no-install-recommends zstd && rm -rf /var/lib/apt/lists/*
