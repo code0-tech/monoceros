@@ -1,4 +1,4 @@
-FROM ghcr.io/code0-tech/build-images/mise:738.1
+FROM ghcr.io/code0-tech/build-images/mise:739.1
 
 RUN apt-get update \
     && apt-get install \
